@@ -36,8 +36,7 @@ nav:
 
 # Configuração dos estilos e scripts customizados
 extra_css:
-  - custom.css
-  - css/extra.css
+  - css/guide.css
   - css/toolbar.css
 
 extra_javascript:
