@@ -1,14 +1,3 @@
-<div style="display: flex; justify-content: flex-end; align-items: center; gap: 8px; margin: 10px 0;">
- <span style="font-size: 14px; color: #555; font-weight: bold;">Tamanho do texto:</span>
- <button onclick="diminuirFonte()" title="Diminuir texto" style="padding: 6px 12px; font-weight: bold; cursor: pointer; border: 1px solid #ccc; border-radius: 4px; background: #f8f9fa;">A-</button>
- <button onclick="resetarFonte()" title="Tamanho normal" style="padding: 6px 12px; font-weight: bold; cursor: pointer; border: 1px solid #ccc; border-radius: 4px; background: #f8f9fa;">A</button>
- <button onclick="aumentarFonte()" title="Aumentar texto" style="padding: 6px 12px; font-weight: bold; cursor: pointer; border: 1px solid #ccc; border-radius: 4px; background: #f8f9fa;">A+</button>
- 
-<button onclick="window.print()" style="background-color: #0056b3; color: white; padding: 6px 16px; border: none; border-radius: 5px; font-size: 14px; cursor: pointer; box-shadow: 0 2px 4px rgba(0,0,0,0.2); margin-left: 10px;">
- 🖨️ Imprimir ou baixar esta página
- </button>
-</div>
-
 # 6. Trilha da dispensa: o que muda
 
 Abra o arquivo “3. Planilha de Custo - Dispensa.xlsx”. Os quatro primeiros passos são idênticos aos do pregão, com três simplificações: não há pesos de complexidade a informar, o mapeamento envolve apenas os seis perfis que atuam na dispensa e a aba CCR_Perfis não traz a linha de verificação de faixa, de modo que a conferência dos custos-hora é visual. Se você já preencheu o kit do pregão, pode copiar os mesmos valores de folha e de overhead. A aba de digitação dos tempos chama-se Tempos_DBV, e a de cálculo, Custo_Dispensa.
@@ -21,10 +10,3 @@ A leitura final traz três números. O mínimo estrito, manchete da dispensa, so
     O art. 72, inciso I, da Lei nº 14.133/2021 exige o estudo técnico preliminar e a análise de riscos apenas se for o caso, faculdade reafirmada, quanto ao estudo, pelo art. 14, inciso I, da Instrução Normativa Seges nº 58/2022 nas hipóteses dos incisos I e II do art. 75. O inciso III do mesmo art. 72 condiciona o parecer jurídico à cláusula se for o caso, e o art. 53, § 5º, autoriza a autoridade jurídica máxima a definir, em ato próprio, as hipóteses de dispensa da análise jurídica, considerados o baixo valor, a baixa complexidade, a entrega imediata ou o uso de minutas padronizadas.
 
     No âmbito federal, a Orientação Normativa AGU nº 69/2021 já exerceu essa competência e afastou a obrigatoriedade da manifestação jurídica nas contratações diretas de pequeno valor fundadas no art. 75, incisos I ou II, salvo se houver contrato não padronizado pelo órgão jurídico ou dúvida suscitada pelo administrador quanto à legalidade da dispensa. Fora dessas hipóteses, a etapa não é evitável. Antes de suprimir qualquer artefato, verifique o ato normativo aplicável ao seu ente e registre o enquadramento nos autos.
-
-<br>
-<div style="text-align: right; margin: 10px 0;">
- <button onclick="window.print()" style="background-color: #0056b3; color: white; padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; box-shadow: 0 2px 4px rgba(0,0,0,0.2);">
- 🖨️ Imprimir ou baixar esta página
- </button>
-</div>

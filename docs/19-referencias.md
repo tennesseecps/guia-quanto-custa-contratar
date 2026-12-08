@@ -1,14 +1,3 @@
-<div style="display: flex; justify-content: flex-end; align-items: center; gap: 8px; margin: 10px 0;">
- <span style="font-size: 14px; color: #555; font-weight: bold;">Tamanho do texto:</span>
- <button onclick="diminuirFonte()" title="Diminuir texto" style="padding: 6px 12px; font-weight: bold; cursor: pointer; border: 1px solid #ccc; border-radius: 4px; background: #f8f9fa;">A-</button>
- <button onclick="resetarFonte()" title="Tamanho normal" style="padding: 6px 12px; font-weight: bold; cursor: pointer; border: 1px solid #ccc; border-radius: 4px; background: #f8f9fa;">A</button>
- <button onclick="aumentarFonte()" title="Aumentar texto" style="padding: 6px 12px; font-weight: bold; cursor: pointer; border: 1px solid #ccc; border-radius: 4px; background: #f8f9fa;">A+</button>
- 
-<button onclick="window.print()" style="background-color: #0056b3; color: white; padding: 6px 16px; border: none; border-radius: 5px; font-size: 14px; cursor: pointer; box-shadow: 0 2px 4px rgba(0,0,0,0.2); margin-left: 10px;">
- 🖨️ Imprimir ou baixar esta página
- </button>
-</div>
-
 # Referências
 
 ## Referências bibliográficas e estudos técnicos
@@ -33,10 +22,3 @@
 * **BRASIL. Ministério da Economia. Secretaria de Gestão. Instrução Normativa Seges/ME nº 58, de 8 de agosto de 2022.** Dispõe sobre a elaboração dos Estudos Técnicos Preliminares — ETP, para a aquisição de bens e a contratação de serviços e obras, no âmbito da administração pública federal direta, autárquica e fundacional, e sobre o Sistema ETP digital. *Diário Oficial da União*, Brasília, DF, 9 ago. 2022.
 * **BRASIL. Ministério da Economia. Secretaria de Gestão. Instrução Normativa Seges/ME nº 81, de 25 de novembro de 2022.** Dispõe sobre a elaboração do Termo de Referência — TR, para a aquisição de bens e a contratação de serviços, no âmbito da administração pública federal direta, autárquica e fundacional, e sobre o Sistema TR digital. *Diário Oficial da União*, Brasília, DF, 28 nov. 2022.
 * **BRASIL. Ministério da Gestão e da Inovação em Serviços Públicos. Instrução Normativa Conjunta Seges-SGPRT/MGI nº 24, de 28 de julho de 2023.** Estabelece orientações a serem observadas pelos órgãos e entidades integrantes do Sistema de Pessoal Civil da Administração Federal — Sipec e do Sistema de Organização e Inovação Institucional do Governo Federal — Siorg, relativas à implementação e execução do Programa de Gestão e Desempenho — PGD. *Diário Oficial da União*, Brasília, DF, 31 jul. 2023.
-
-<br>
-<div style="text-align: right; margin: 10px 0;">
- <button onclick="window.print()" style="background-color: #0056b3; color: white; padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; box-shadow: 0 2px 4px rgba(0,0,0,0.2);">
- 🖨️ Imprimir ou baixar esta página
- </button>
-</div>

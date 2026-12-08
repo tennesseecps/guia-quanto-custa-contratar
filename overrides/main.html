@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block content %}
+  {% if page and page.file.src_path != "manual-completo.md" %}
+    <div class="guide-toolbar" role="group" aria-label="Ferramentas de leitura">
+      <span class="guide-toolbar__label">Tamanho do texto:</span>
+      <button type="button" class="guide-toolbar__font" onclick="diminuirFonte()" title="Diminuir texto" aria-label="Diminuir tamanho do texto">A-</button>
+      <button type="button" class="guide-toolbar__font" onclick="resetarFonte()" title="Tamanho normal" aria-label="Restaurar tamanho do texto">A</button>
+      <button type="button" class="guide-toolbar__font" onclick="aumentarFonte()" title="Aumentar texto" aria-label="Aumentar tamanho do texto">A+</button>
+      <button type="button" class="guide-toolbar__print" onclick="window.print()">🖨️ Imprimir ou baixar esta página</button>
+    </div>
+  {% endif %}
+  {{ super() }}
+{% endblock %}

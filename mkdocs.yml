@@ -2,6 +2,7 @@ site_name: Quanto Custa Contratar? — Guia de Mensuração de Custos
 
 theme:
   name: readthedocs
+  custom_dir: overrides
 
 markdown_extensions:
   - md_in_html
@@ -37,6 +38,7 @@ nav:
 extra_css:
   - custom.css
   - css/extra.css
+  - css/toolbar.css
 
 extra_javascript:
   - js/custom.js

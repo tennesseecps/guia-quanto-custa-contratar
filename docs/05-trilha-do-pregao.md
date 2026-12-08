@@ -1,14 +1,3 @@
-<div style="display: flex; justify-content: flex-end; align-items: center; gap: 8px; margin: 10px 0;">
- <span style="font-size: 14px; color: #555; font-weight: bold;">Tamanho do texto:</span>
- <button onclick="diminuirFonte()" title="Diminuir texto" style="padding: 6px 12px; font-weight: bold; cursor: pointer; border: 1px solid #ccc; border-radius: 4px; background: #f8f9fa;">A-</button>
- <button onclick="resetarFonte()" title="Tamanho normal" style="padding: 6px 12px; font-weight: bold; cursor: pointer; border: 1px solid #ccc; border-radius: 4px; background: #f8f9fa;">A</button>
- <button onclick="aumentarFonte()" title="Aumentar texto" style="padding: 6px 12px; font-weight: bold; cursor: pointer; border: 1px solid #ccc; border-radius: 4px; background: #f8f9fa;">A+</button>
- 
-<button onclick="window.print()" style="background-color: #0056b3; color: white; padding: 6px 16px; border: none; border-radius: 5px; font-size: 14px; cursor: pointer; box-shadow: 0 2px 4px rgba(0,0,0,0.2); margin-left: 10px;">
- 🖨️ Imprimir ou baixar esta página
- </button>
-</div>
-
 # 5. Trilha do pregão: passo a passo na planilha
 
 <div style="border: 1px solid #cbd5e1; border-radius: 10px; background-color: #ffffff; padding: 18px 16px; margin: 20px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
@@ -187,10 +176,3 @@ Ao lado de cada componente está a referência federal de 2025 e o percentual da
     A comparação com a referência federal só vale se você manteve a mesma cesta de etapas, a mesma capacidade prática e as mesmas regras de agregação. Um custo menor que o federal não significa, por si, eficiência: pode refletir apenas remunerações menores. Um custo maior tampouco significa desperdício: pode refletir carreiras mais caras. No levantamento federal, o custo-hora variou 3,6 vezes entre as unidades, e foi ele, e não o tempo de execução, o principal fator a explicar a diferença de custo entre elas.
 
     O que a régua revela de mais valioso é a estrutura interna do seu processo: quais etapas concentram custo, tipicamente estudo técnico preliminar, termo de referência, estimativa de preços e ajustes após o parecer jurídico, que no federal responderam por 71,6% do custo recorrente, e onde simplificar.
-
-<br>
-<div style="text-align: right; margin: 10px 0;">
- <button onclick="window.print()" style="background-color: #0056b3; color: white; padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; box-shadow: 0 2px 4px rgba(0,0,0,0.2);">
- 🖨️ Imprimir ou baixar esta página
- </button>
-</div>

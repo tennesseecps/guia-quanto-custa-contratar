@@ -1,14 +1,3 @@
-<div style="display: flex; justify-content: flex-end; align-items: center; gap: 8px; margin: 10px 0;">
- <span style="font-size: 14px; color: #555; font-weight: bold;">Tamanho do texto:</span>
- <button onclick="diminuirFonte()" title="Diminuir texto" style="padding: 6px 12px; font-weight: bold; cursor: pointer; border: 1px solid #ccc; border-radius: 4px; background: #f8f9fa;">A-</button>
- <button onclick="resetarFonte()" title="Tamanho normal" style="padding: 6px 12px; font-weight: bold; cursor: pointer; border: 1px solid #ccc; border-radius: 4px; background: #f8f9fa;">A</button>
- <button onclick="aumentarFonte()" title="Aumentar texto" style="padding: 6px 12px; font-weight: bold; cursor: pointer; border: 1px solid #ccc; border-radius: 4px; background: #f8f9fa;">A+</button>
- 
-<button onclick="window.print()" style="background-color: #0056b3; color: white; padding: 6px 16px; border: none; border-radius: 5px; font-size: 14px; cursor: pointer; box-shadow: 0 2px 4px rgba(0,0,0,0.2); margin-left: 10px;">
- 🖨️ Imprimir ou baixar esta página
- </button>
-</div>
-
 # 7. Validar antes de publicar o número
 
 Um número de custo circula rápido dentro da organização e é difícil de corrigir depois. Três procedimentos baratos separam uma estimativa defensável de uma planilha preenchida, e nenhum deles exige nova coleta. O primeiro mede a largura e a robustez do número. O segundo o submete à conferência da área que executa o processo. O terceiro registra as decisões de depuração e as premissas adotadas. A aba Resultado do kit do pregão já entrega dois insumos prontos para o primeiro deles, o custo em cada cenário de complexidade e a triangulação com o estudo FIA/USP; no kit da dispensa, que não trabalha com cenários, o insumo automático é apenas a triangulação. Os três procedimentos são documentados em papel de trabalho.
@@ -42,10 +31,3 @@ O que sustenta o número diante de um questionamento futuro não é a planilha, 
 Redija em seguida a declaração de premissas com o que a sua unidade adotou, incluindo o número de respondentes por etapa, o método de intervalo empregado e a faixa resultante: índice de tempo produtivo, jornada adotada, estimador do CCR, convenção do denominador do overhead, piso de inclusão da folha, regra de classificação de complexidade, uso de proxy na análise jurídica, etapas acrescentadas à cesta de referência e etapas deixadas sem resposta.
 
 Essa declaração é a sua nota metodológica e responde de antemão às perguntas que um revisor externo faria. Confira, por fim, que os dois kits foram preenchidos com os mesmos parâmetros. As abas Inputs e Custos_Indiretos e as linhas de perfil comuns devem estar idênticas no pregão e na dispensa, sob pena de os dois números não serem comparáveis entre si nem somáveis.
-
-<br>
-<div style="text-align: right; margin: 10px 0;">
- <button onclick="window.print()" style="background-color: #0056b3; color: white; padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; box-shadow: 0 2px 4px rgba(0,0,0,0.2);">
- 🖨️ Imprimir ou baixar esta página
- </button>
-</div>

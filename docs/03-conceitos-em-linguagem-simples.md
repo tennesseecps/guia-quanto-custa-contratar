@@ -1,14 +1,3 @@
-<div style="display: flex; justify-content: flex-end; align-items: center; gap: 8px; margin: 10px 0;">
- <span style="font-size: 14px; color: #555; font-weight: bold;">Tamanho do texto:</span>
- <button onclick="diminuirFonte()" title="Diminuir texto" style="padding: 6px 12px; font-weight: bold; cursor: pointer; border: 1px solid #ccc; border-radius: 4px; background: #f8f9fa;">A-</button>
- <button onclick="resetarFonte()" title="Tamanho normal" style="padding: 6px 12px; font-weight: bold; cursor: pointer; border: 1px solid #ccc; border-radius: 4px; background: #f8f9fa;">A</button>
- <button onclick="aumentarFonte()" title="Aumentar texto" style="padding: 6px 12px; font-weight: bold; cursor: pointer; border: 1px solid #ccc; border-radius: 4px; background: #f8f9fa;">A+</button>
- 
-<button onclick="window.print()" style="background-color: #0056b3; color: white; padding: 6px 16px; border: none; border-radius: 5px; font-size: 14px; cursor: pointer; box-shadow: 0 2px 4px rgba(0,0,0,0.2); margin-left: 10px;">
- 🖨️ Imprimir ou baixar esta página
- </button>
-</div>
-
 # 3. Os conceitos em linguagem simples
 
 ## 3.1 A ideia do TDABC em uma frase
@@ -260,10 +249,3 @@ O ciclo custa R$ 187.968,58 por ano e consome 1.239 horas, ou 0,85 servidor-ano 
     O custo do ciclo é um valor por ano e não tem referência federal, porque o levantamento da CGU não o mediu. Não o some ao custo do pregão nem ao da dispensa. Isso misturaria um custo anual com um custo por processo e impediria a comparação com a régua federal.
 
     Se quiser o custo total de planejar e contratar no ano, faça a soma no total anual: custo do ciclo mais o número de pregões e de dispensas do ano multiplicado pelo custo de cada um. Registre na declaração de premissas as atividades medidas e a forma de contar cada uma.
-
-<br>
-<div style="text-align: right; margin: 10px 0;">
- <button onclick="window.print()" style="background-color: #0056b3; color: white; padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; box-shadow: 0 2px 4px rgba(0,0,0,0.2);">
- 🖨️ Imprimir ou baixar esta página
- </button>
-</div>

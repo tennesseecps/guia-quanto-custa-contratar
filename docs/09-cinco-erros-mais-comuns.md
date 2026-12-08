@@ -1,14 +1,3 @@
-<div style="display: flex; justify-content: flex-end; align-items: center; gap: 8px; margin: 10px 0;">
- <span style="font-size: 14px; color: #555; font-weight: bold;">Tamanho do texto:</span>
- <button onclick="diminuirFonte()" title="Diminuir texto" style="padding: 6px 12px; font-weight: bold; cursor: pointer; border: 1px solid #ccc; border-radius: 4px; background: #f8f9fa;">A-</button>
- <button onclick="resetarFonte()" title="Tamanho normal" style="padding: 6px 12px; font-weight: bold; cursor: pointer; border: 1px solid #ccc; border-radius: 4px; background: #f8f9fa;">A</button>
- <button onclick="aumentarFonte()" title="Aumentar texto" style="padding: 6px 12px; font-weight: bold; cursor: pointer; border: 1px solid #ccc; border-radius: 4px; background: #f8f9fa;">A+</button>
- 
-<button onclick="window.print()" style="background-color: #0056b3; color: white; padding: 6px 16px; border: none; border-radius: 5px; font-size: 14px; cursor: pointer; box-shadow: 0 2px 4px rgba(0,0,0,0.2); margin-left: 10px;">
- 🖨️ Imprimir ou baixar esta página
- </button>
-</div>
-
 # 9. Os cinco erros mais comuns
 
 1. Ratear a estrutura pelo número de processos, em vez de pela capacidade. Além de inflar o custo, o rateio por processo o torna instável sem que nada tenha mudado na organização.
@@ -23,10 +12,3 @@
 4. Preencher tempo de calendário em vez de tempo trabalhado. O processo levou três meses, mas a etapa consumiu trinta horas de trabalho ativo. O modelo mede horas de trabalho, não prazos.
 
 5. Comparar com estudos de parâmetros diferentes. Um estudo que não inclui estudo técnico preliminar e mapa de riscos, obrigações da Lei nº 14.133/2021, sempre parecerá mais barato. Compare somente com a mesma cesta de etapas e a mesma lei de regência.
-
-<br>
-<div style="text-align: right; margin: 10px 0;">
- <button onclick="window.print()" style="background-color: #0056b3; color: white; padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; box-shadow: 0 2px 4px rgba(0,0,0,0.2);">
- 🖨️ Imprimir ou baixar esta página
- </button>
-</div>

@@ -1,14 +1,3 @@
-<div style="display: flex; justify-content: flex-end; align-items: center; gap: 8px; margin: 10px 0;">
- <span style="font-size: 14px; color: #555; font-weight: bold;">Tamanho do texto:</span>
- <button onclick="diminuirFonte()" title="Diminuir texto" style="padding: 6px 12px; font-weight: bold; cursor: pointer; border: 1px solid #ccc; border-radius: 4px; background: #f8f9fa;">A-</button>
- <button onclick="resetarFonte()" title="Tamanho normal" style="padding: 6px 12px; font-weight: bold; cursor: pointer; border: 1px solid #ccc; border-radius: 4px; background: #f8f9fa;">A</button>
- <button onclick="aumentarFonte()" title="Aumentar texto" style="padding: 6px 12px; font-weight: bold; cursor: pointer; border: 1px solid #ccc; border-radius: 4px; background: #f8f9fa;">A+</button>
- 
-<button onclick="window.print()" style="background-color: #0056b3; color: white; padding: 6px 16px; border: none; border-radius: 5px; font-size: 14px; cursor: pointer; box-shadow: 0 2px 4px rgba(0,0,0,0.2); margin-left: 10px;">
- 🖨️ Imprimir ou baixar esta página
- </button>
-</div>
-
 # Introdução
 
 Este guia foi escrito para o gestor que nunca trabalhou com custeio e quer descobrir quanto a sua organização gasta, em trabalho de servidores e em estrutura, para conduzir cada processo de contratação. Ele reproduz, em linguagem direta, a metodologia que a Controladoria-Geral da União aplicou a 10 unidades do Poder Executivo federal, tomando como base de referência o exercício de 2025 e com execução dos trabalhos em 2026.
@@ -20,10 +9,3 @@ O método empregado é o custeio baseado em atividades e tempo, conhecido pela s
 O texto percorre o caminho completo em passos numerados. Cada passo indica o dado a coletar, a fonte de onde extraí-lo, o cálculo a executar e o resultado esperado. Ao final da replicação, a unidade terá o custo do processo em três cenários de complexidade, saberá quais etapas concentram o maior consumo de recursos e poderá comparar o custo administrativo com o valor efetivamente contratado.
 
 Duas planilhas acompanham este documento. Os kits de replicação “2. Planilha de Custo - Pregão.xlsx” e “3. Planilha de Custo - Dispensa.xlsx” trazem todas as fórmulas montadas e dados de exemplo que devem ser substituídos pelos dados da própria unidade. Os dois instrumentos de coleta constam dos Anexos IV e V, prontos para impressão e envio.
-
-<br>
-<div style="text-align: right; margin: 10px 0;">
- <button onclick="window.print()" style="background-color: #0056b3; color: white; padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; box-shadow: 0 2px 4px rgba(0,0,0,0.2);">
- 🖨️ Imprimir ou baixar esta página
- </button>
-</div>
