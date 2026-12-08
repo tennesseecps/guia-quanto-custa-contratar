@@ -46,6 +46,7 @@ extra_css:
   - css/accessibility.css
   - css/home.css
   - css/context-nav.css
+  - css/admonitions.css
 
 extra_javascript:
   - js/custom.js

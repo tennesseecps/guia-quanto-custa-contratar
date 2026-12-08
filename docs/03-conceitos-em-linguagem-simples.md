@@ -171,7 +171,7 @@ Ao reportar o resultado, portanto, prefira a formulação correta. Diga que a ra
 
 Quando você pergunta a vários servidores quanto tempo leva uma etapa, quase sempre um ou dois respondem valores muito acima dos demais. Se usar a média, esses extremos puxam o resultado para cima e distorcem tudo. A mediana, que é o valor do meio da fila, resiste aos extremos e descreve melhor o servidor típico, o que importa porque distribuições de tempo são assimétricas à direita: há um piso natural de horas e não há teto.
 
-!!! note "Exemplo trabalhado"
+!!! example "Exemplo trabalhado"
     Na etapa de estimativa de preços, sete servidores do Instituto Alfa responderam, para complexidade média: 20, 25, 28, 30, 32, 38 e 300 horas. A média seria 67,6 horas, mais do que o dobro do que qualquer servidor típico informou, por causa de uma única resposta. A mediana é 30 horas e representa fielmente o caso comum. A resposta de 300 horas fica sinalizada pelas regras de qualidade do Passo 6, mas a sua retirada deslocaria a mediana de 30 para 29 horas, apenas 3,3%, abaixo do limite de materialidade. Ela é mantida com registro, e o valor que vai para a planilha continua sendo 30 horas. Repare no que esse mesmo exemplo revela quando se olha para a dispersão em vez do centro: com sete respostas, a mediana de 30 horas convive com um intervalo que vai de 20 a 300 horas. O número é utilizável; a precisão que ele aparenta, não. O item 7.1 mostra como medir essa largura sem nenhuma fórmula e como levá-la ao resultado.
 
 ## 3.7 Quem responde, o que informa e como os tempos se somam

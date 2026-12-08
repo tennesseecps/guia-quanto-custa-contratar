@@ -52,7 +52,7 @@ Preencha as células amarelas: o ano de referência, o nome da sua unidade, a ta
 
 Os campos de jornada, dias úteis e fator de eficiência vêm preenchidos com os parâmetros federais e já calculam a capacidade prática de 87.696 minutos. Podem ser ajustados à realidade da sua unidade, nas condições das perguntas 3 e 11, lembrando que a comparação com a referência federal só vale na configuração padrão. Comece pelo campo 2: substituir Instituto Alfa (EXEMPLO) pelo nome da sua unidade é o que desliga os avisos de dado ilustrativo e ativa a leitura oficial na aba Resultado.
 
-!!! note "Exemplo trabalhado · taxa patronal efetiva"
+!!! example "Exemplo trabalhado · taxa patronal efetiva"
     O Instituto Alfa apurou na folha que recolheu R$ 38,5 milhões de contribuições patronais, somados RPPS e Funpresp, sobre R$ 200 milhões de remunerações no ano. A taxa efetiva é 38,5 ÷ 200 = 19,25%. É essa conta, com os números da sua folha, que deve entrar no campo 4. Não use um percentual genérico de livro. No levantamento federal, a taxa efetiva variou de 8,89% a 24,11% entre as unidades, conforme a composição de vínculos de cada uma.
 
 ## <span class="guide-trail-heading-marker">2</span> Passo 2 · Aba Custos_Indiretos
@@ -68,7 +68,7 @@ Incluir os cedidos amplia o denominador, reduz o custo indireto por hora e é, p
 
     Há uma exclusão de natureza distinta e igualmente importante. Auxílio-alimentação, auxílio-transporte e assistência à saúde pagos no GND 3 também saem do overhead, porque já entram no CCR pelo lado da folha. Mantê-los nos dois lugares contaria o mesmo custo duas vezes.
 
-!!! note "Exemplo trabalhado · overhead"
+!!! example "Exemplo trabalhado · overhead"
     O Instituto Alfa classificou R$ 20 milhões de prediais, R$ 8 milhões de TIC, R$ 10 milhões de apoio administrativo e R$ 4 milhões de demais custos, totalizando R$ 42 milhões elegíveis. Com 1.500 servidores, a capacidade total é 1.500 × 87.696 = 131.544.000 minutos. O overhead é 42.000.000 ÷ 131.544.000 = R$ 0,3193 por minuto, ou R$ 19,16 por hora. Esse valor entra igual no custo-hora de todos os perfis.
 
 ## <span class="guide-trail-heading-marker">3</span> Passo 3 · Aba Pools_Perfis
@@ -96,7 +96,7 @@ Nada a preencher. A aba busca as medianas do Passo 3, aplica os encargos, soma o
 
 A linha da Assessoria Jurídica está usando a taxa patronal do campo 5, e não a do campo 4? E a hierarquia faz sentido? Em geral, autoridade e jurídica custam mais por hora que os demais perfis. A última linha da aba avisa sozinha quando algum CCR sai da faixa usual de R$ 30 a R$ 800 por hora.
 
-!!! note "Exemplo trabalhado · conferência do CCR"
+!!! example "Exemplo trabalhado · conferência do CCR"
     Área Requisitante do Instituto Alfa: remuneração mediana de R$ 180.000, encargos de 19,25% equivalentes a R$ 34.650 e benefícios de R$ 14.000 somam R$ 228.650 por ano. Dividindo pela capacidade de 87.696 minutos, chega-se a R$ 2,6073 por minuto. Somando o overhead de R$ 0,3193, o CCR é de R$ 2,9266 por minuto, ou R$ 175,60 por hora. Confira na célula J6 da aba.
 
 ## <span class="guide-trail-heading-marker">5</span> Passo 5 · Aplicar o questionário de tempos
@@ -107,7 +107,7 @@ Envie aos servidores que efetivamente executam as etapas: quem elabora termos de
 
 Exija a justificativa de cada estimativa. Ela é o principal antídoto contra o viés de memória e de ancoragem, que é a fragilidade conhecida de qualquer coleta de tempo por autodeclaração. Peça que a estimativa seja ancorada em evidência verificável, como a análise de processos concluídos no sistema eletrônico de informações, os registros dos sistemas de compras ou indicadores de desempenho da unidade.
 
-!!! note "Modelo · convite aos respondentes"
+!!! model "Modelo · convite aos respondentes"
     Prezada equipe, nossa organização está medindo quanto custa, em horas de trabalho, conduzir cada etapa do processo de contratação, pela mesma metodologia aplicada pela CGU aos órgãos federais. Pedimos que responda ao questionário anexo apenas nas questões do seu perfil de atuação.
 
     Informe as horas que você pessoalmente dedica à atividade, e não o esforço da equipe inteira. Para calcular, estime as horas efetivamente trabalhadas por você, por dia, na atividade, e multiplique pelo número de dias úteis em que você atuou nela.
@@ -157,7 +157,7 @@ A Equipe de Apoio não tem etapa própria na cesta de referência, porque no lev
 
 Cada etapa traz o fundamento legal correspondente, útil para responder a questionamentos internos sobre por que aquela etapa existe, e um marcador de bloco: REC para as 17 etapas recorrentes, presentes em todo processo; SRP para as três etapas que só existem quando há registro de preços; e CONT para as duas que só existem quando há impugnação, pedido de esclarecimento ou recurso. Os subtotais por bloco são calculados automaticamente.
 
-!!! note "Exemplo trabalhado · da mediana ao custo"
+!!! example "Exemplo trabalhado · da mediana ao custo"
     Com as medianas lançadas, a aba Custo_Pregão calcula cada custo sem nenhuma intervenção. O documento de formalização da demanda do Instituto Alfa, com 6 horas medianas na complexidade média e perfil da Área Requisitante a R$ 175,60 por hora, custa R$ 1.053,57 no cenário médio. A mesma lógica se repete nas 22 etapas e nos três cenários.
 
 ## <span class="guide-trail-heading-marker">9</span> Passo 9 · Ler a aba Resultado
