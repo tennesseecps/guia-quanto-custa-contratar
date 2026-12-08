@@ -1,13 +1,58 @@
 {% extends "base.html" %}
 
+{% block styles %}
+  <link rel="stylesheet" href="https://cdngovbr-ds.estaleiro.serpro.gov.br/design-system/fonts/rawline/css/rawline.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@govbr-ds/core@3/dist/core.min.css">
+  {{ super() }}
+{% endblock %}
+
+{% block site_name %}
+  <a class="guide-skip" href="#guide-main-content">Ir para o conteúdo</a>
+  <a class="guide-brand" href="{{ nav.homepage.url|url }}">
+    <strong>Quanto custa contratar?</strong>
+    <span>Guia de mensuração de custos</span>
+  </a>
+{% endblock %}
+
+{% block mobile_nav %}
+  <a class="guide-skip" href="#guide-main-content">Ir para o conteúdo</a>
+  {{ super() }}
+{% endblock %}
+
+{% block footer %}
+  {{ super() }}
+  <footer class="guide-institution-footer">
+    <strong>Quanto custa contratar?</strong>
+    <p>Secretaria de Gestão e Inovação / MGI · Controladoria-Geral da União</p>
+    <p>Minuta · 1ª edição · Brasília, setembro de 2026</p>
+    <p>Versão experimental do guia, sem caráter de publicação oficial.</p>
+    <a href="https://www.gov.br/ds/">Design System Gov.br</a>
+  </footer>
+{% endblock %}
+
 {% block content %}
+  <header class="guide-institution-header">
+    <div class="guide-institution-identity">
+      <strong>Governo Federal</strong>
+      <span>Secretaria de Gestão e Inovação / MGI · CGU</span>
+    </div>
+    <span class="guide-draft-label">Versão experimental · Minuta</span>
+  </header>
+  <div class="guide-service-header">
+    <div>
+      <strong>Quanto custa contratar?</strong>
+      <span>Guia de mensuração de custos</span>
+    </div>
+    <button type="button" class="br-button guide-contrast-toggle" id="guide-contrast-toggle" aria-pressed="false" hidden>◐ Alto contraste</button>
+  </div>
+  <div id="guide-main-content" tabindex="-1">
   {% if page and page.file.src_path != "manual-completo.md" %}
     <div class="guide-toolbar" role="group" aria-label="Ferramentas de leitura">
       <span class="guide-toolbar__label">Tamanho do texto:</span>
-      <button type="button" class="guide-toolbar__font" id="guide-font-decrease" onclick="diminuirFonte()" title="Diminuir texto" aria-label="Diminuir tamanho do texto">A-</button>
-      <button type="button" class="guide-toolbar__font" id="guide-font-reset" onclick="resetarFonte()" title="Tamanho normal" aria-label="Restaurar tamanho do texto">A</button>
-      <button type="button" class="guide-toolbar__font" id="guide-font-increase" onclick="aumentarFonte()" title="Aumentar texto" aria-label="Aumentar tamanho do texto">A+</button>
-      <button type="button" class="guide-toolbar__print" onclick="window.print()">🖨️ Imprimir ou baixar esta página</button>
+      <button type="button" class="br-button guide-toolbar__font" id="guide-font-decrease" onclick="diminuirFonte()" title="Diminuir texto" aria-label="Diminuir tamanho do texto">A-</button>
+      <button type="button" class="br-button guide-toolbar__font" id="guide-font-reset" onclick="resetarFonte()" title="Tamanho normal" aria-label="Restaurar tamanho do texto">A</button>
+      <button type="button" class="br-button guide-toolbar__font" id="guide-font-increase" onclick="aumentarFonte()" title="Aumentar texto" aria-label="Aumentar tamanho do texto">A+</button>
+      <button type="button" class="br-button guide-toolbar__print" onclick="window.print()">Imprimir ou baixar esta página</button>
       <span id="guide-font-status" class="guide-visually-hidden" role="status" aria-live="polite"></span>
     </div>
   {% endif %}
@@ -32,4 +77,5 @@
   {% else %}
     {{ super() }}
   {% endif %}
+  </div>
 {% endblock %}

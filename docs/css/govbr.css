@@ -1,0 +1,229 @@
+/* Integração visual baseada no protótipo aprovado. O tema continua responsável pela navegação. */
+:root {
+    --guide-blue: #1351b4;
+    --guide-navy: #071d41;
+    --guide-ink: #333;
+    --guide-line: #d5d5d5;
+    --guide-light: #edf5ff;
+}
+body, .wy-nav-content, .rst-content, .wy-nav-side, .wy-nav-top,
+.rst-content h1, .rst-content h2, .rst-content h3, .rst-content h4,
+.rst-content h5, .rst-content h6, button, input, select {
+    font-family: Rawline, Arial, sans-serif;
+}
+body, .wy-nav-content, .rst-content { color: var(--guide-ink); }
+.rst-content :is(h1,h2,h3,h4,h5,h6) { color: var(--guide-navy); }
+.wy-nav-side, .wy-side-nav-search, .wy-nav-top { background: var(--guide-navy); }
+.wy-menu-vertical a { color: #fff; }
+.wy-menu-vertical a:hover { background: #174478; }
+.wy-menu-vertical li.current > a, .wy-menu-vertical li.on a {
+    color: var(--guide-navy);
+    background: var(--guide-light);
+    border-left: 4px solid var(--guide-blue);
+}
+.wy-menu-vertical li.current li a { color: #071d41; }
+.wy-side-nav-search > a.guide-brand {
+    display: block;
+    text-align: left;
+    color: #fff;
+    padding: 10px 6px;
+    white-space: normal;
+}
+.guide-brand strong, .guide-brand span { display: block; }
+.guide-brand span { font-size: .8rem; font-weight: 500; margin-top: 6px; }
+.guide-institution-header, .guide-service-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    border-bottom: 1px solid var(--guide-line);
+    padding: 14px 0;
+    margin-bottom: 12px;
+}
+.guide-institution-identity strong, .guide-service-header strong {
+    color: var(--guide-navy);
+    font-size: 1.2rem;
+    display: block;
+}
+.guide-institution-identity span, .guide-service-header span {
+    font-size: .82rem;
+    display: block;
+    color: #555;
+}
+.guide-draft-label { font-size: .75rem; font-weight: 700; color: #555; }
+.guide-service-header { margin-bottom: 22px; }
+.guide-skip {
+    position: absolute;
+    left: 8px;
+    top: -200px;
+    z-index: 10000;
+    background: #fff;
+    color: #1351b4 !important;
+    padding: 12px;
+}
+.guide-skip:focus { top: 8px; }
+.rst-content .section[itemprop="articleBody"] a:not(.headerlink) {
+    color: var(--guide-blue);
+}
+.guide-toolbar .br-button, .guide-service-header .br-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid var(--guide-blue);
+    border-radius: 24px;
+    padding: 7px 16px;
+    min-height: 40px;
+    min-width: 42px;
+    color: var(--guide-blue);
+    font-weight: 700;
+    background: #fff;
+    box-shadow: none;
+    white-space: normal;
+}
+.guide-toolbar .guide-toolbar__print { background: var(--guide-blue); color: #fff; }
+.guide-toolbar .br-button:hover, .guide-service-header .br-button:hover { box-shadow: inset 0 0 0 1px currentColor; }
+.rst-content .section[itemprop="articleBody"] .guide-home-hero {
+    background: var(--guide-light);
+    border: 0;
+    border-left: 5px solid var(--guide-blue);
+    border-radius: 0;
+    padding: 30px 32px;
+    margin: 16px 0 28px;
+}
+.rst-content .section[itemprop="articleBody"] .guide-home-hero h1 {
+    color: var(--guide-navy);
+    font-size: 2.2em;
+    letter-spacing: -.03em;
+    line-height: 1.16;
+}
+.rst-content .section[itemprop="articleBody"] .guide-home-institution {
+    color: var(--guide-blue);
+    font-size: .76em;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+}
+.guide-home-edition, .guide-home-authors { color: #555; font-size: .85em; }
+.guide-edition-tag {
+    display: inline-block;
+    background: #fff2cb;
+    color: #664800;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 4px;
+    margin-right: 6px;
+}
+.rst-content .section[itemprop="articleBody"] #guide-task-grid { gap: 18px; }
+.rst-content .section[itemprop="articleBody"] #guide-task-grid .guide-home-card {
+    border: 1px solid #ddd;
+    border-top: 3px solid var(--guide-blue);
+    border-radius: 0;
+    box-shadow: 0 2px 7px #071d411c;
+    padding: 22px;
+    margin: 0;
+}
+.rst-content .section[itemprop="articleBody"] #guide-task-grid .guide-home-card h3 {
+    color: var(--guide-navy);
+    font-size: 1.18em;
+    margin: 10px 0;
+}
+.rst-content .section[itemprop="articleBody"] #guide-task-grid .guide-home-card h3 a { color: var(--guide-navy); }
+.guide-task-icon {
+    display: inline-flex;
+    width: 42px;
+    height: 42px;
+    background: var(--guide-light);
+    color: var(--guide-blue);
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+.guide-task-icon svg { width: 24px; height: 24px; stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.guide-task-filter { margin: 18px 0 22px; }
+.guide-task-filter label { display: block; color: var(--guide-ink); font-weight: 600; margin-bottom: 8px; }
+.guide-task-filter input {
+    display: block;
+    width: 100%;
+    max-width: 560px;
+    min-height: 44px;
+    border: 1px solid #777;
+    border-radius: 4px;
+    padding: 10px 14px;
+    color: var(--guide-ink);
+    background: #fff;
+}
+#guide-task-results { margin: 8px 0 0; }
+.guide-home-toc > ul { columns: 2; column-gap: 26px; }
+.guide-home-toc li { break-inside: avoid; margin-bottom: 8px; }
+.guide-institution-footer {
+    background: var(--guide-navy);
+    color: #fff;
+    padding: 22px;
+    margin-top: 28px;
+    font-size: .85rem;
+    overflow-wrap: anywhere;
+}
+.guide-institution-footer p { font-size: inherit; color: inherit; margin: 4px 0; }
+.guide-institution-footer a { color: #fff; text-decoration: underline; }
+.rst-content .section[itemprop="articleBody"] .guide-context-nav a[aria-current="location"] { border-left-color: var(--guide-blue); background: var(--guide-light); }
+.guide-task-filter[hidden], #guide-task-results[hidden], #guide-task-grid [hidden], .guide-contrast-toggle[hidden] { display: none !important; }
+a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible {
+    outline: 3px solid #c2850c;
+    outline-offset: 3px;
+}
+@media screen and (min-width: 1100px) {
+    .wy-nav-content:has(.guide-home-hero) { max-width: 1080px !important; }
+}
+@media screen and (max-width: 600px) {
+    .rst-content .section[itemprop="articleBody"] .guide-home-hero { padding: 20px; }
+    .rst-content .section[itemprop="articleBody"] .guide-home-hero h1 { font-size: 1.9em; }
+    .guide-home-toc > ul { columns: 1; }
+    .guide-toolbar .br-button { min-height: 44px; }
+}
+/* High contrast: explicitly cover the theme and the guide components. */
+html.guide-contrast {
+    --guide-blue: #ffdf00;
+    --guide-navy: #fff;
+    --guide-ink: #fff;
+    --guide-line: #aaa;
+    --guide-light: #222;
+    color-scheme: dark;
+}
+html.guide-contrast body,
+html.guide-contrast .wy-nav-content-wrap,
+html.guide-contrast .wy-nav-content,
+html.guide-contrast .wy-nav-side,
+html.guide-contrast .wy-side-nav-search,
+html.guide-contrast .wy-nav-top,
+html.guide-contrast .rst-content,
+html.guide-contrast .rst-content .section[itemprop="articleBody"] :is(.guide-home-card,.guide-context-nav,.admonition,table,th,td,pre,code,div[class^="guide-"],[style*="background"],.guide-edition-tag),
+html.guide-contrast .guide-institution-footer,
+html.guide-contrast .guide-task-filter input,
+html.guide-contrast .guide-toolbar button,
+html.guide-contrast .guide-contrast-toggle {
+    color: #fff !important;
+    background-color: #000 !important;
+    border-color: #aaa !important;
+}
+html.guide-contrast .rst-content .section[itemprop="articleBody"] :is(p,li,span,strong,em,h1,h2,h3,h4,h5,h6,summary,small,[style*="color"]),
+html.guide-contrast .guide-institution-header *,
+html.guide-contrast .guide-service-header *,
+html.guide-contrast .guide-brand *,
+html.guide-contrast .wy-menu-vertical li.current a {
+    color: #fff !important;
+}
+html.guide-contrast .rst-content a:not(.headerlink),
+html.guide-contrast .wy-menu-vertical a,
+html.guide-contrast .guide-institution-footer a { color: #ffdf00 !important; }
+html.guide-contrast .wy-menu-vertical li.current > a,
+html.guide-contrast .wy-menu-vertical li.current li a,
+html.guide-contrast .rst-content .guide-context-nav a[aria-current="location"] { background: #222 !important; color: #ffdf00 !important; }
+html.guide-contrast .rst-content .guide-context-nav a[aria-current="location"] { border-left-color: #ffdf00 !important; }
+html.guide-contrast .rst-content .admonition-title { background: #000 !important; color: #ffdf00 !important; }
+html.guide-contrast .guide-task-icon { color: #ffdf00 !important; }
+html.guide-contrast :focus-visible { outline: 3px solid #ffdf00 !important; }
+@media print {
+    .guide-institution-header, .guide-service-header, .guide-task-filter, .guide-institution-footer, .guide-skip { display: none !important; }
+    .guide-home-toc > ul { columns: 1; }
+}
