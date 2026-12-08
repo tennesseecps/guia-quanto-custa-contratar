@@ -15,7 +15,7 @@
 
     function captureBaseSizes() {
         const elements = [content, ...content.querySelectorAll(textSelector)]
-            .filter(el => !el.closest(".guide-toolbar, mjx-container, .MathJax, script, style"));
+            .filter(el => !el.closest(".guide-toolbar, .guide-context-nav, mjx-container, .MathJax, script, style"));
         // Read all sizes before changing any element; nested text is not scaled twice.
         const original = elements.map(el => [el, getComputedStyle(el).fontSize]);
         original.forEach(([el, font]) => {

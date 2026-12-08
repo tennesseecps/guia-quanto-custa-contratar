@@ -45,9 +45,11 @@ extra_css:
   - css/components.css
   - css/accessibility.css
   - css/home.css
+  - css/context-nav.css
 
 extra_javascript:
   - js/custom.js
   - js/font-size.js
   - js/tables.js
+  - js/context-nav.js
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js

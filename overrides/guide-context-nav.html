@@ -1,0 +1,18 @@
+{# A semantic, server-rendered table of contents. No JavaScript is required for links. #}
+{% macro render_sections(items) %}
+<ul class="guide-context-list">
+  {% for item in items %}
+  <li>
+    <a href="{{ item.url|e }}">{{ item.title|striptags|e }}</a>
+    {% if item.children %}{{ render_sections(item.children) }}{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{% endmacro %}
+
+<nav class="guide-context-nav" aria-label="Nesta página">
+  <details class="guide-context-details" open>
+    <summary>Nesta página</summary>
+    {{ render_sections(section_links.items) }}
+  </details>
+</nav>

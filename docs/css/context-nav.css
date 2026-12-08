@@ -1,0 +1,90 @@
+/* Sumário contextual: compacto em telas estreitas, lateral em telas amplas. */
+.rst-content .section[itemprop="articleBody"] .guide-context-layout,
+.rst-content .section[itemprop="articleBody"] .guide-chapter-body {
+    min-width: 0;
+}
+.rst-content .section[itemprop="articleBody"] .guide-context-nav {
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background: #f8fafc;
+    padding: 12px 16px;
+    margin: 12px 0 24px;
+    font-size: .875rem;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+.rst-content .guide-context-nav summary {
+    color: #164e87;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 4px 0;
+}
+.rst-content .guide-context-nav summary:focus-visible {
+    outline: 2px solid #0056b3;
+    outline-offset: 3px;
+}
+.rst-content .guide-context-nav .guide-context-list {
+    list-style: none;
+    margin: 8px 0 0;
+    padding: 0;
+}
+.rst-content .guide-context-nav .guide-context-list li {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.rst-content .guide-context-nav .guide-context-list .guide-context-list {
+    margin: 0 0 4px 10px;
+    padding-left: 6px;
+    border-left: 1px solid #cbd5e1;
+}
+.rst-content .section[itemprop="articleBody"] .guide-context-nav a {
+    display: block;
+    padding: 6px 8px;
+    border-left: 3px solid transparent;
+    color: #164e87;
+    font-size: inherit;
+    line-height: inherit;
+}
+.rst-content .section[itemprop="articleBody"] .guide-context-nav a[aria-current="location"] {
+    border-left-color: #0056b3;
+    background: #e4edf7;
+    color: #123e70;
+    font-weight: 700;
+}
+.rst-content .guide-chapter-body :is(h1,h2,h3,h4,h5,h6)[id] {
+    scroll-margin-top: 4rem;
+}
+@media screen and (min-width: 1280px) {
+    .wy-nav-content:has(.guide-context-layout) {
+        max-width: 1120px !important;
+    }
+    .rst-content .section[itemprop="articleBody"] .guide-context-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 220px;
+        column-gap: 24px;
+        align-items: start;
+    }
+    .rst-content .section[itemprop="articleBody"] .guide-context-nav {
+        grid-column: 2;
+        grid-row: 1;
+        position: sticky;
+        top: 16px;
+        max-height: calc(100vh - 32px);
+        overflow-y: auto;
+        margin: 0;
+        padding: 10px 12px;
+    }
+    .rst-content .section[itemprop="articleBody"] .guide-chapter-body {
+        grid-column: 1;
+        grid-row: 1;
+    }
+}
+@media print {
+    .rst-content .section[itemprop="articleBody"] .guide-context-nav {
+        display: none !important;
+    }
+    .rst-content .section[itemprop="articleBody"] .guide-context-layout {
+        display: block;
+    }
+}

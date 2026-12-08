@@ -11,5 +11,25 @@
       <span id="guide-font-status" class="guide-visually-hidden" role="status" aria-live="polite"></span>
     </div>
   {% endif %}
-  {{ super() }}
+  {# Use the MkDocs-generated anchors; omit the page title itself. #}
+  {% set section_links = namespace(items=[]) %}
+  {% if page and not page.is_homepage and page.file.src_path != "manual-completo.md" %}
+    {% for item in page.toc %}
+      {% if item.level == 1 %}
+        {% set section_links.items = section_links.items + item.children %}
+      {% else %}
+        {% set section_links.items = section_links.items + [item] %}
+      {% endif %}
+    {% endfor %}
+  {% endif %}
+  {% if section_links.items %}
+    <div class="guide-context-layout">
+      {% include "guide-context-nav.html" %}
+      <div class="guide-chapter-body">
+        {{ super() }}
+      </div>
+    </div>
+  {% else %}
+    {{ super() }}
+  {% endif %}
 {% endblock %}
