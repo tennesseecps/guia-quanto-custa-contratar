@@ -16,6 +16,7 @@ markdown_extensions:
 
 nav:
   - Início: index.md
+  - Materiais de apoio: materiais.md
   - Introdução: 00-introducao.md
   - 1. Como usar este guia: 01-como-usar-este-guia.md
   - 2. O método TDABC em uma página: 02-metodo-tdabc-em-uma-pagina.md

@@ -64,7 +64,7 @@ Confira os dados antes da publicação e saiba como utilizar os números na gest
 
 <div class="guide-home-card" markdown="1">
 
-### [Consultar instrumentos e parâmetros](12-anexo-i-parametros-e-referencias.md)
+### [Consultar instrumentos e parâmetros](materiais.md)
 
 Localize os questionários e as referências federais para aplicar a metodologia.
 
@@ -75,6 +75,8 @@ Localize os questionários e as referências federais para aplicar a metodologia
 </div>
 
 ## Materiais de apoio
+
+[Acessar a central de materiais de apoio](materiais.md) para consultar os instrumentos disponíveis e a situação das planilhas de replicação.
 
 O guia descreve duas planilhas de replicação, uma para pregão eletrônico e outra para dispensa. Os questionários de coleta e os parâmetros de referência podem ser consultados nos anexos.
 
