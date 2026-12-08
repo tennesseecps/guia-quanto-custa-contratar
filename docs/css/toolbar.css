@@ -36,8 +36,24 @@
     outline: 2px solid #164e87;
     outline-offset: 3px;
 }
-@media (max-width: 480px) {
-    .guide-toolbar__print { margin-left: 0; }
+@media screen and (max-width: 480px) {
+    .guide-toolbar {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        justify-content: stretch;
+    }
+    .guide-toolbar__label,
+    .guide-toolbar__print {
+        grid-column: 1 / -1;
+    }
+    .guide-toolbar__print {
+        margin-left: 0;
+        white-space: normal;
+    }
+    .guide-toolbar button {
+        min-height: 44px;
+        min-width: 44px;
+    }
 }
 @media print {
     .guide-toolbar { display: none !important; }

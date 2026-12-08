@@ -3,6 +3,10 @@ site_name: Quanto Custa Contratar? — Guia de Mensuração de Custos
 theme:
   name: readthedocs
   custom_dir: overrides
+  locale: pt_BR
+
+hooks:
+  - hooks/language.py
 
 markdown_extensions:
   - md_in_html
@@ -39,8 +43,10 @@ extra_css:
   - css/guide.css
   - css/toolbar.css
   - css/components.css
+  - css/accessibility.css
 
 extra_javascript:
   - js/custom.js
   - js/font-size.js
+  - js/tables.js
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js

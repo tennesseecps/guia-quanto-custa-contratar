@@ -1,0 +1,80 @@
+/* Acessibilidade e adaptação ao espaço disponível, sem alterar o tema. */
+.rst-content .section[itemprop="articleBody"][data-guide-font-scaled][data-guide-base-font],
+.rst-content .section[itemprop="articleBody"][data-guide-font-scaled] [data-guide-base-font] {
+    font-size: calc(var(--guide-base-font) * var(--guide-font-scale)) !important;
+}
+
+.guide-visually-hidden {
+    position: absolute !important;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+.guide-toolbar button[aria-disabled="true"] {
+    opacity: .65;
+    cursor: default;
+}
+.rst-content .section[itemprop="articleBody"] a:not(.headerlink) {
+    color: #0056b3;
+    text-decoration: underline;
+    text-underline-offset: .12em;
+}
+.rst-content .section[itemprop="articleBody"] a:not(.headerlink):hover {
+    color: #003f86;
+}
+a:focus-visible, button:focus-visible, input:focus-visible,
+.guide-table-scroll:focus-visible, .wy-table-responsive:focus-visible {
+    outline: 2px solid #0056b3;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 4px #fff;
+}
+
+/* Preserve a circular marker even when its label is enlarged. */
+.rst-content .section[itemprop="articleBody"][data-guide-font-scaled]
+:is([class*="guide-step-marker-"], .guide-operator-outline, .guide-operator-solid,
+    .guide-trail-step-marker, .guide-trail-result-marker, .guide-trail-heading-marker) {
+    min-width: 1.8em;
+    min-height: 1.8em;
+}
+
+/* Isolate wide tables instead of widening the entire document. */
+.rst-content .section[itemprop="articleBody"] :is(.guide-table-scroll, .wy-table-responsive) {
+    max-width: 100%;
+    overflow-x: auto;
+}
+@media screen and (max-width: 768px) {
+    .rst-content .section[itemprop="articleBody"] {
+        overflow-wrap: anywhere;
+        min-width: 0;
+    }
+    .rst-content .section[itemprop="articleBody"] table:has(tr > :nth-child(4)) {
+        min-width: 32rem;
+    }
+    .rst-content .section[itemprop="articleBody"] :is(.guide-method-header, .guide-method-body, .guide-method-footer) {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+    .rst-content .section[itemprop="articleBody"] :is(.guide-concept-panel, .guide-trail-panel) {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+    .rst-content .section[itemprop="articleBody"] :is(.guide-calculation-input, .guide-calculation-total,
+        .guide-calculation-base, .guide-calculation-overhead) {
+        min-width: 0;
+        max-width: 100%;
+    }
+    .rst-content .section[itemprop="articleBody"] :is(.guide-capacity-productive, .guide-capacity-other) {
+        min-width: 0;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .rst-content img, #lightbox-overlay, #lightbox-image, #lightbox-close {
+        transition: none !important;
+        animation: none !important;
+    }
+}

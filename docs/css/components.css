@@ -80,7 +80,7 @@
 
 .rst-content .section[itemprop="articleBody"] .guide-input-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
     gap: 14px;
     margin-bottom: 10px;
 }
@@ -144,7 +144,7 @@
 
 .rst-content .section[itemprop="articleBody"] .guide-process-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
     gap: 14px;
     margin-bottom: 12px;
 }
@@ -247,7 +247,7 @@
 
 .rst-content .section[itemprop="articleBody"] .guide-result-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
     gap: 14px;
     margin-bottom: 18px;
 }
@@ -642,7 +642,7 @@
 
 .rst-content .section[itemprop="articleBody"] .guide-comparison-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
     gap: 16px;
     margin-bottom: 12px;
 }
@@ -714,7 +714,7 @@
 
 .rst-content .section[itemprop="articleBody"] .guide-trail-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(72px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 72px), 1fr));
     gap: 10px;
     text-align: center;
     margin-bottom: 12px;
