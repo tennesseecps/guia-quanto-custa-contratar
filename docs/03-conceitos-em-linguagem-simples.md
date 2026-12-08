@@ -10,53 +10,53 @@ Para isso funcionar, precisamos de dois ingredientes: o custo da hora de trabalh
 
 Pegue tudo o que um servidor custa por ano: remuneração bruta, encargos patronais que o órgão recolhe sobre ela e benefícios como auxílio-alimentação, transporte e saúde. Divida pelo tempo que ele efetivamente tem disponível para produzir no ano. Some uma pequena parcela dos custos da estrutura, chamada de overhead (custos indiretos de estrutura, rateados por hora de capacidade disponível). O resultado é o custo de um minuto, ou de uma hora, daquele perfil de servidor:
 
-<div style="border: 1px solid #cbd5e1; border-radius: 10px; background-color: #ffffff; padding: 18px; margin: 20px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
-  <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; margin-bottom: 14px;">
-    <div style="background-color: #f8fafc; border: 1px solid #cbd5e1; border-top: 4px solid #164e87; border-radius: 8px; padding: 12px 14px; text-align: center; min-width: 145px;">
-      <div style="font-weight: bold; color: #164e87; font-size: 14px;">Remuneração</div>
-      <div style="font-size: 13.5px; color: #0f172a; margin-top: 4px;">R$ 180.000/ano</div>
+<div class="guide-concept-panel">
+  <div class="guide-calculation-row">
+    <div class="guide-calculation-input">
+      <div class="guide-calculation-label">Remuneração</div>
+      <div class="guide-calculation-value">R$ 180.000/ano</div>
     </div>
-    <span style="display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 50%; border: 2px solid #164e87; color: #164e87; font-weight: bold;">+</span>
-    <div style="background-color: #f8fafc; border: 1px solid #cbd5e1; border-top: 4px solid #164e87; border-radius: 8px; padding: 12px 14px; text-align: center; min-width: 145px;">
-      <div style="font-weight: bold; color: #164e87; font-size: 14px;">Encargos 19,25%</div>
-      <div style="font-size: 13.5px; color: #0f172a; margin-top: 4px;">R$ 34.650/ano</div>
+    <span class="guide-operator-outline">+</span>
+    <div class="guide-calculation-input">
+      <div class="guide-calculation-label">Encargos 19,25%</div>
+      <div class="guide-calculation-value">R$ 34.650/ano</div>
     </div>
-    <span style="display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 50%; border: 2px solid #164e87; color: #164e87; font-weight: bold;">+</span>
-    <div style="background-color: #f8fafc; border: 1px solid #cbd5e1; border-top: 4px solid #164e87; border-radius: 8px; padding: 12px 14px; text-align: center; min-width: 145px;">
-      <div style="font-weight: bold; color: #164e87; font-size: 14px;">Benefícios</div>
-      <div style="font-size: 13.5px; color: #0f172a; margin-top: 4px;">R$ 14.000/ano</div>
+    <span class="guide-operator-outline">+</span>
+    <div class="guide-calculation-input">
+      <div class="guide-calculation-label">Benefícios</div>
+      <div class="guide-calculation-value">R$ 14.000/ano</div>
     </div>
-    <span style="display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-weight: bold;">=</span>
-    <div style="background-color: #eff6ff; border: 1px solid #93c5fd; border-top: 4px solid #164e87; border-radius: 8px; padding: 12px 16px; text-align: center; min-width: 175px;">
-      <div style="font-weight: bold; color: #164e87; font-size: 14px;">Custo anual do recurso</div>
-      <div style="font-size: 13.5px; font-weight: bold; color: #0f172a; margin-top: 4px;">R$ 228.650/ano</div>
+    <span class="guide-operator-solid">=</span>
+    <div class="guide-calculation-total">
+      <div class="guide-calculation-label">Custo anual do recurso</div>
+      <div class="guide-calculation-value-bold">R$ 228.650/ano</div>
     </div>
   </div>
 
-  <div style="text-align: center; font-size: 13.5px; font-weight: bold; color: #164e87; margin: 8px 0 12px 0;">
+  <div class="guide-calculation-note">
     ↓ &nbsp;(&divide; 87.696 min · capacidade prática (MGI 70%))
   </div>
 
-  <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; margin-bottom: 12px;">
-    <div style="background-color: #eff6ff; border: 1px solid #93c5fd; border-top: 4px solid #164e87; border-radius: 8px; padding: 12px 18px; text-align: center; min-width: 175px;">
-      <div style="font-weight: bold; color: #164e87; font-size: 14px;">Custo de pessoal</div>
-      <div style="font-size: 13.5px; color: #0f172a; margin-top: 4px;">R$ 2,6073/min</div>
+  <div class="guide-overhead-row">
+    <div class="guide-calculation-base">
+      <div class="guide-calculation-label">Custo de pessoal</div>
+      <div class="guide-calculation-value">R$ 2,6073/min</div>
     </div>
-    <span style="display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 50%; border: 2px solid #164e87; color: #164e87; font-weight: bold;">+</span>
-    <div style="background-color: #fef9c3; border: 1px solid #fde047; border-top: 4px solid #eab308; border-radius: 8px; padding: 12px 18px; text-align: center; min-width: 175px;">
-      <div style="font-weight: bold; color: #854d0e; font-size: 14px;">Overhead</div>
-      <div style="font-size: 13.5px; color: #0f172a; margin-top: 4px;">R$ 0,3193/min</div>
+    <span class="guide-operator-outline">+</span>
+    <div class="guide-calculation-overhead">
+      <div class="guide-overhead-label">Overhead</div>
+      <div class="guide-calculation-value">R$ 0,3193/min</div>
     </div>
   </div>
 
-  <div style="text-align: center; font-size: 16px; font-weight: bold; color: #15803d; margin: 4px 0 10px 0;">↓</div>
+  <div class="guide-calculation-arrow">↓</div>
 
-  <div style="max-width: 340px; margin: 0 auto 12px auto; background-color: #dcfce7; border: 1px solid #86efac; border-top: 4px solid #15803d; border-radius: 8px; padding: 12px 18px; text-align: center;">
-    <div style="font-weight: bold; color: #166534; font-size: 15px;">CCR do perfil</div>
-    <div style="font-size: 14px; font-weight: bold; color: #14532d; margin-top: 4px;">R$ 2,9266/min = R$ 175,60/h</div>
+  <div class="guide-calculation-result">
+    <div class="guide-calculation-result-title">CCR do perfil</div>
+    <div class="guide-calculation-result-value">R$ 2,9266/min = R$ 175,60/h</div>
   </div>
 
-  <div style="text-align: center; font-size: 12.5px; color: #475569; border-top: 1px solid #e2e8f0; padding-top: 8px;">
+  <div class="guide-diagram-caption">
     Exemplo: perfil Área Requisitante do Instituto Alfa · o overhead vem da aba Custos_Indiretos e entra igual para todos os perfis
   </div>
 </div>
@@ -77,28 +77,28 @@ A mesma decomposição, em tabela, com a origem de cada componente:
 
 Ninguém produz 100% do expediente. Há pausas, interrupções, reuniões e transições entre tarefas, além de férias, feriados e afastamentos. O Ministério da Gestão e da Inovação padronizou, na metodologia de Dimensionamento da Força de Trabalho desenvolvida com a Universidade de Brasília, o Índice de Tempo Produtivo de 0,70 como fração produtiva realista:
 
-<div style="border: 1px solid #cbd5e1; border-radius: 10px; background-color: #ffffff; padding: 18px; margin: 20px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
-  <div style="text-align: center; font-weight: bold; color: #164e87; font-size: 14.5px; margin-bottom: 8px;">
+<div class="guide-concept-panel">
+  <div class="guide-capacity-title">
     261 dias úteis &times; 8 horas = 2.088 horas teóricas no ano
   </div>
-  <div style="border-top: 2px solid #164e87; border-left: 2px solid #164e87; border-right: 2px solid #164e87; height: 8px; margin-bottom: 8px;"></div>
+  <div class="guide-capacity-bracket"></div>
 
-  <div style="display: flex; flex-wrap: wrap; border: 1px solid #cbd5e1; border-radius: 8px; overflow: hidden; margin-bottom: 14px;">
-    <div style="flex: 7 1 280px; background-color: #dcfce7; border-right: 2px dashed #15803d; padding: 14px; text-align: center;">
-      <div style="font-weight: bold; color: #166534; font-size: 14.5px;">70% produtivo · fator de eficiência MGI</div>
-      <div style="font-size: 13.5px; color: #14532d; margin-top: 4px;">1.461,6 horas = 87.696 minutos por servidor/ano</div>
+  <div class="guide-capacity-bar">
+    <div class="guide-capacity-productive">
+      <div class="guide-capacity-productive-title">70% produtivo · fator de eficiência MGI</div>
+      <div class="guide-capacity-productive-value">1.461,6 horas = 87.696 minutos por servidor/ano</div>
     </div>
-    <div style="flex: 3 1 180px; background-color: #f1f5f9; padding: 14px; text-align: center; display: flex; flex-direction: column; justify-content: center;">
-      <div style="font-size: 13px; font-weight: bold; color: #475569;">30% · pausas, interrupções,</div>
-      <div style="font-size: 13px; color: #475569;">transições entre tarefas</div>
+    <div class="guide-capacity-other">
+      <div class="guide-capacity-other-title">30% · pausas, interrupções,</div>
+      <div class="guide-muted-text">transições entre tarefas</div>
     </div>
   </div>
 
-  <div style="background-color: #eff6ff; border: 1px solid #bfdbfe; border-top: 4px solid #164e87; border-radius: 8px; padding: 12px 16px;">
-    <div style="font-weight: bold; color: #164e87; font-size: 14px; margin-bottom: 4px;">
+  <div class="guide-concept-callout">
+    <div class="guide-concept-callout-title">
       Por que 87.696 é fixo: é o denominador de todos os CCRs e do overhead.
     </div>
-    <div style="font-size: 13.5px; color: #334155;">
+    <div class="guide-concept-callout-text">
       Mudar o fator quebra a comparabilidade com a referência federal; o padrão MGI já absorve as ineficiências de qualquer organização.
     </div>
   </div>
@@ -114,44 +114,44 @@ Como o CCR é inversamente proporcional à capacidade prática, alterar o índic
 
 O processo de contratação não acontece no vácuo. Consome sala iluminada, computador, rede, recepção, protocolo. Esses custos indiretos precisam entrar, mas da forma correta. O contraste abaixo, com os números do Instituto Alfa, mostra o porquê:
 
-<div style="border: 1px solid #cbd5e1; border-radius: 10px; background-color: #ffffff; padding: 18px; margin: 20px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-bottom: 12px;">
-    <div style="background-color: #fef2f2; border: 1px solid #fca5a5; border-top: 4px solid #b91c1c; border-radius: 8px; padding: 16px;">
-      <div style="font-weight: bold; color: #991b1b; font-size: 14.5px; margin-bottom: 8px;">
+<div class="guide-concept-panel">
+  <div class="guide-comparison-grid">
+    <div class="guide-comparison-negative">
+      <div class="guide-comparison-negative-title">
         ✖ CAMINHO ERRADO: dividir por processos
       </div>
-      <div style="font-weight: bold; color: #0f172a; font-size: 14px; margin-bottom: 8px;">
+      <div class="guide-comparison-subtitle">
         R$ 42 milhões &divide; 800 processos = R$ 52.500 por processo
       </div>
-      <ul style="margin: 0 0 10px 0; padding-left: 18px; font-size: 13.5px; color: #334155;">
+      <ul class="guide-comparison-list">
         <li>mais caro que o próprio trabalho no processo;</li>
         <li>metade dos processos no ano seguinte? o valor dobra;</li>
         <li>o custo fica refém do volume, não da estrutura.</li>
       </ul>
-      <div style="font-weight: bold; color: #991b1b; font-size: 13.5px;">
+      <div class="guide-comparison-negative-note">
         Resultado: número instável e não comparável
       </div>
     </div>
 
-    <div style="background-color: #f0fdf4; border: 1px solid #86efac; border-top: 4px solid #15803d; border-radius: 8px; padding: 16px;">
-      <div style="font-weight: bold; color: #166534; font-size: 14.5px; margin-bottom: 8px;">
+    <div class="guide-comparison-positive">
+      <div class="guide-comparison-positive-title">
         ✔ CAMINHO TDABC: dividir pela capacidade
       </div>
-      <div style="font-weight: bold; color: #0f172a; font-size: 14px; margin-bottom: 8px;">
+      <div class="guide-comparison-subtitle">
         R$ 42 mi &divide; (1.500 serv. &times; 87.696 min) = R$ 0,3193/min
       </div>
-      <ul style="margin: 0 0 10px 0; padding-left: 18px; font-size: 13.5px; color: #334155;">
+      <ul class="guide-comparison-list">
         <li>o R$/min entra no custo-hora de todos os perfis;</li>
         <li>cada processo carrega só a estrutura do tempo que usou;</li>
         <li>estável mesmo se o volume de processos variar.</li>
       </ul>
-      <div style="font-weight: bold; color: #166534; font-size: 13.5px;">
+      <div class="guide-comparison-positive-note">
         É o que a aba Custos_Indiretos faz automaticamente
       </div>
     </div>
   </div>
 
-  <div style="text-align: center; font-size: 12.5px; color: #475569; border-top: 1px solid #e2e8f0; padding-top: 8px;">
+  <div class="guide-diagram-caption">
     Números do exemplo Instituto Alfa · a regra vale para qualquer porte de organização
   </div>
 </div>

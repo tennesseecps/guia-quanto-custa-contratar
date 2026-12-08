@@ -1,0 +1,773 @@
+/* Componentes visuais dos capítulos 2, 3 e 5.
+ * Declarações extraídas dos estilos inline, sem alterar valores.
+ * Escopo do conteúdo do tema Read the Docs para preservar a cascata.
+ */
+
+.rst-content .section[itemprop="articleBody"] .guide-method-panel {
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    margin: 20px 0;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-method-header {
+    background-color: #164e87;
+    color: #ffffff;
+    padding: 20px 24px;
+    border-bottom: 4px solid #eab308;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-method-eyebrow {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #fde047;
+    margin-bottom: 4px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-method-title {
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 6px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-method-subtitle {
+    font-size: 14px;
+    color: #e2e8f0;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-method-body {
+    padding: 20px 24px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-method-step-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-step-marker-blue {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #164e87;
+    color: #ffffff;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-step-label-blue {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.06em;
+    color: #164e87;
+    text-transform: uppercase;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-step-title {
+    font-size: 16px;
+    font-weight: bold;
+    color: #0f172a;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-input-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 14px;
+    margin-bottom: 10px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-input-card {
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-top: 4px solid #164e87;
+    border-radius: 8px;
+    padding: 14px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-input-card-title {
+    font-weight: bold;
+    color: #164e87;
+    margin-bottom: 6px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-card-text-spaced {
+    font-size: 13.5px;
+    margin: 0 0 10px 0;
+    color: #334155;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-input-source {
+    font-size: 12px;
+    font-weight: bold;
+    color: #475569;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 6px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-arrow-blue {
+    text-align: center;
+    font-size: 18px;
+    color: #164e87;
+    font-weight: bold;
+    margin: 6px 0 14px 0;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-step-marker-gold {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #a16207;
+    color: #ffffff;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-step-label-gold {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.06em;
+    color: #a16207;
+    text-transform: uppercase;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-process-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 14px;
+    margin-bottom: 12px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-process-card {
+    background-color: #fefce8;
+    border: 1px solid #fde047;
+    border-top: 4px solid #eab308;
+    border-radius: 8px;
+    padding: 14px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-process-card-title {
+    font-weight: bold;
+    color: #854d0e;
+    margin-bottom: 6px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-card-text-compact {
+    font-size: 13.5px;
+    margin: 0 0 8px 0;
+    color: #334155;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-process-result {
+    font-size: 13px;
+    font-weight: bold;
+    color: #713f12;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-process-result-small {
+    font-size: 12.5px;
+    font-weight: bold;
+    color: #713f12;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-card-text-last {
+    font-size: 13.5px;
+    margin: 0;
+    color: #334155;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-arrow-gold {
+    text-align: center;
+    font-size: 18px;
+    color: #854d0e;
+    font-weight: bold;
+    margin: 4px 0 8px 0;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-process-summary {
+    background-color: #fef9c3;
+    border: 1px solid #eab308;
+    border-radius: 8px;
+    padding: 14px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-process-summary-title {
+    font-size: 15.5px;
+    font-weight: bold;
+    color: #713f12;
+    margin-bottom: 4px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-muted-text {
+    font-size: 13px;
+    color: #475569;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-arrow-green {
+    text-align: center;
+    font-size: 18px;
+    color: #15803d;
+    font-weight: bold;
+    margin: 4px 0 14px 0;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-step-marker-green {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #15803d;
+    color: #ffffff;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-step-label-green {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.06em;
+    color: #15803d;
+    text-transform: uppercase;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-result-card {
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-top: 4px solid #15803d;
+    border-radius: 8px;
+    padding: 14px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-result-card-title {
+    font-weight: bold;
+    color: #164e87;
+    margin-bottom: 10px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-pill-green {
+    background-color: #dcfce7;
+    border: 1px solid #86efac;
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #166534;
+    text-align: center;
+    margin-bottom: 6px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-pill-gold {
+    background-color: #fef9c3;
+    border: 1px solid #fde047;
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #854d0e;
+    text-align: center;
+    margin-bottom: 6px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-pill-red-last {
+    background-color: #fee2e2;
+    border: 1px solid #fca5a5;
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #991b1b;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-result-note {
+    font-size: 13px;
+    font-weight: bold;
+    color: #0f172a;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-result-detail {
+    font-size: 12.5px;
+    color: #475569;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-pill-gold-last {
+    background-color: #fef9c3;
+    border: 1px solid #fde047;
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #854d0e;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-decision-step-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-step-marker-orange {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #c2410c;
+    color: #ffffff;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-step-label-orange {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.06em;
+    color: #c2410c;
+    text-transform: uppercase;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-decision-callout {
+    background-color: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-left: 4px solid #164e87;
+    border-radius: 8px;
+    padding: 14px;
+    margin-bottom: 12px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-decision-callout-title {
+    font-weight: bold;
+    color: #164e87;
+    margin-bottom: 4px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-card-text-tight {
+    font-size: 13.5px;
+    margin: 0 0 4px 0;
+    color: #334155;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-decision-warning {
+    background-color: #fee2e2;
+    border: 1px solid #fca5a5;
+    border-radius: 8px;
+    padding: 12px 14px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 13.5px;
+    color: #991b1b;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-method-footer {
+    background-color: #f1f5f9;
+    border-top: 1px solid #e2e8f0;
+    padding: 10px 24px;
+    text-align: center;
+    font-size: 11px;
+    color: #64748b;
+    letter-spacing: 0.04em;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-concept-panel {
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    background-color: #ffffff;
+    padding: 18px;
+    margin: 20px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-calculation-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-calculation-input {
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-top: 4px solid #164e87;
+    border-radius: 8px;
+    padding: 12px 14px;
+    text-align: center;
+    min-width: 145px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-calculation-label {
+    font-weight: bold;
+    color: #164e87;
+    font-size: 14px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-calculation-value {
+    font-size: 13.5px;
+    color: #0f172a;
+    margin-top: 4px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-operator-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    border: 2px solid #164e87;
+    color: #164e87;
+    font-weight: bold;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-operator-solid {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background-color: #164e87;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-calculation-total {
+    background-color: #eff6ff;
+    border: 1px solid #93c5fd;
+    border-top: 4px solid #164e87;
+    border-radius: 8px;
+    padding: 12px 16px;
+    text-align: center;
+    min-width: 175px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-calculation-value-bold {
+    font-size: 13.5px;
+    font-weight: bold;
+    color: #0f172a;
+    margin-top: 4px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-calculation-note {
+    text-align: center;
+    font-size: 13.5px;
+    font-weight: bold;
+    color: #164e87;
+    margin: 8px 0 12px 0;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-overhead-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-calculation-base {
+    background-color: #eff6ff;
+    border: 1px solid #93c5fd;
+    border-top: 4px solid #164e87;
+    border-radius: 8px;
+    padding: 12px 18px;
+    text-align: center;
+    min-width: 175px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-calculation-overhead {
+    background-color: #fef9c3;
+    border: 1px solid #fde047;
+    border-top: 4px solid #eab308;
+    border-radius: 8px;
+    padding: 12px 18px;
+    text-align: center;
+    min-width: 175px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-overhead-label {
+    font-weight: bold;
+    color: #854d0e;
+    font-size: 14px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-calculation-arrow {
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    color: #15803d;
+    margin: 4px 0 10px 0;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-calculation-result {
+    max-width: 340px;
+    margin: 0 auto 12px auto;
+    background-color: #dcfce7;
+    border: 1px solid #86efac;
+    border-top: 4px solid #15803d;
+    border-radius: 8px;
+    padding: 12px 18px;
+    text-align: center;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-calculation-result-title {
+    font-weight: bold;
+    color: #166534;
+    font-size: 15px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-calculation-result-value {
+    font-size: 14px;
+    font-weight: bold;
+    color: #14532d;
+    margin-top: 4px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-diagram-caption {
+    text-align: center;
+    font-size: 12.5px;
+    color: #475569;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 8px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-capacity-title {
+    text-align: center;
+    font-weight: bold;
+    color: #164e87;
+    font-size: 14.5px;
+    margin-bottom: 8px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-capacity-bracket {
+    border-top: 2px solid #164e87;
+    border-left: 2px solid #164e87;
+    border-right: 2px solid #164e87;
+    height: 8px;
+    margin-bottom: 8px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-capacity-bar {
+    display: flex;
+    flex-wrap: wrap;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 14px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-capacity-productive {
+    flex: 7 1 280px;
+    background-color: #dcfce7;
+    border-right: 2px dashed #15803d;
+    padding: 14px;
+    text-align: center;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-capacity-productive-title {
+    font-weight: bold;
+    color: #166534;
+    font-size: 14.5px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-capacity-productive-value {
+    font-size: 13.5px;
+    color: #14532d;
+    margin-top: 4px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-capacity-other {
+    flex: 3 1 180px;
+    background-color: #f1f5f9;
+    padding: 14px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-capacity-other-title {
+    font-size: 13px;
+    font-weight: bold;
+    color: #475569;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-concept-callout {
+    background-color: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-top: 4px solid #164e87;
+    border-radius: 8px;
+    padding: 12px 16px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-concept-callout-title {
+    font-weight: bold;
+    color: #164e87;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-concept-callout-text {
+    font-size: 13.5px;
+    color: #334155;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-comparison-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+    margin-bottom: 12px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-comparison-negative {
+    background-color: #fef2f2;
+    border: 1px solid #fca5a5;
+    border-top: 4px solid #b91c1c;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-comparison-negative-title {
+    font-weight: bold;
+    color: #991b1b;
+    font-size: 14.5px;
+    margin-bottom: 8px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-comparison-subtitle {
+    font-weight: bold;
+    color: #0f172a;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-comparison-list {
+    margin: 0 0 10px 0;
+    padding-left: 18px;
+    font-size: 13.5px;
+    color: #334155;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-comparison-negative-note {
+    font-weight: bold;
+    color: #991b1b;
+    font-size: 13.5px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-comparison-positive {
+    background-color: #f0fdf4;
+    border: 1px solid #86efac;
+    border-top: 4px solid #15803d;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-comparison-positive-title {
+    font-weight: bold;
+    color: #166534;
+    font-size: 14.5px;
+    margin-bottom: 8px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-comparison-positive-note {
+    font-weight: bold;
+    color: #166534;
+    font-size: 13.5px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-trail-panel {
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    background-color: #ffffff;
+    padding: 18px 16px;
+    margin: 20px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-trail-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(72px, 1fr));
+    gap: 10px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-trail-step-marker {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #164e87;
+    color: #ffffff;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 6px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-trail-step-label {
+    font-size: 12.5px;
+    color: #334155;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-trail-result-marker {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #15803d;
+    color: #ffffff;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 6px;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-trail-result-label {
+    font-size: 12.5px;
+    font-weight: bold;
+    color: #166534;
+}
+
+.rst-content .section[itemprop="articleBody"] .guide-trail-heading-marker {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background-color: #164e87;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    vertical-align: middle;
+    margin-right: 6px;
+}

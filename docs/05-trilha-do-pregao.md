@@ -1,52 +1,52 @@
 # 5. Trilha do pregão: passo a passo na planilha
 
-<div style="border: 1px solid #cbd5e1; border-radius: 10px; background-color: #ffffff; padding: 18px 16px; margin: 20px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(72px, 1fr)); gap: 10px; text-align: center; margin-bottom: 12px;">
+<div class="guide-trail-panel">
+  <div class="guide-trail-grid">
     <div>
-      <div style="width: 36px; height: 36px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-weight: bold; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 6px;">1</div>
-      <div style="font-size: 12.5px; color: #334155;">Inputs</div>
+      <div class="guide-trail-step-marker">1</div>
+      <div class="guide-trail-step-label">Inputs</div>
     </div>
     <div>
-      <div style="width: 36px; height: 36px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-weight: bold; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 6px;">2</div>
-      <div style="font-size: 12.5px; color: #334155;">Custos</div>
+      <div class="guide-trail-step-marker">2</div>
+      <div class="guide-trail-step-label">Custos</div>
     </div>
     <div>
-      <div style="width: 36px; height: 36px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-weight: bold; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 6px;">3</div>
-      <div style="font-size: 12.5px; color: #334155;">Pools</div>
+      <div class="guide-trail-step-marker">3</div>
+      <div class="guide-trail-step-label">Pools</div>
     </div>
     <div>
-      <div style="width: 36px; height: 36px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-weight: bold; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 6px;">4</div>
-      <div style="font-size: 12.5px; color: #334155;">CCR</div>
+      <div class="guide-trail-step-marker">4</div>
+      <div class="guide-trail-step-label">CCR</div>
     </div>
     <div>
-      <div style="width: 36px; height: 36px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-weight: bold; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 6px;">5</div>
-      <div style="font-size: 12.5px; color: #334155;">Questionário</div>
+      <div class="guide-trail-step-marker">5</div>
+      <div class="guide-trail-step-label">Questionário</div>
     </div>
     <div>
-      <div style="width: 36px; height: 36px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-weight: bold; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 6px;">6</div>
-      <div style="font-size: 12.5px; color: #334155;">Limpeza</div>
+      <div class="guide-trail-step-marker">6</div>
+      <div class="guide-trail-step-label">Limpeza</div>
     </div>
     <div>
-      <div style="width: 36px; height: 36px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-weight: bold; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 6px;">7</div>
-      <div style="font-size: 12.5px; color: #334155;">Medianas</div>
+      <div class="guide-trail-step-marker">7</div>
+      <div class="guide-trail-step-label">Medianas</div>
     </div>
     <div>
-      <div style="width: 36px; height: 36px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-weight: bold; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 6px;">8</div>
-      <div style="font-size: 12.5px; color: #334155;">Tempos</div>
+      <div class="guide-trail-step-marker">8</div>
+      <div class="guide-trail-step-label">Tempos</div>
     </div>
     <div>
-      <div style="width: 36px; height: 36px; border-radius: 50%; background-color: #15803d; color: #ffffff; font-weight: bold; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 6px;">9</div>
-      <div style="font-size: 12.5px; font-weight: bold; color: #166534;">Resultado</div>
+      <div class="guide-trail-result-marker">9</div>
+      <div class="guide-trail-result-label">Resultado</div>
     </div>
   </div>
-  <div style="text-align: center; font-size: 12.5px; color: #475569; border-top: 1px solid #e2e8f0; padding-top: 8px;">
+  <div class="guide-diagram-caption">
     A trilha completa · os nove passos valem igualmente para a dispensa, com o seu próprio questionário
   </div>
 </div>
 
 Abra o arquivo “2. Planilha de Custo - Pregão.xlsx”. A aba Instruções resume a ordem de preenchimento e a legenda de cores: células amarelas recebem os seus dados; células brancas com borda contêm fórmulas e não devem ser editadas. Ao longo dos passos usaremos o Instituto Alfa, órgão fictício com 1.500 servidores, que já vem preenchido como exemplo.
 
-## <span style="display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-size: 15px; font-weight: bold; vertical-align: middle; margin-right: 6px;">1</span> Passo 1 · Aba Inputs
+## <span class="guide-trail-heading-marker">1</span> Passo 1 · Aba Inputs
 
 Preencha as células amarelas: o ano de referência, o nome da sua unidade, a taxa efetiva de contribuição patronal da sua folha e a taxa da carreira da assessoria jurídica, se for externa, como a AGU. Em seguida, informe os três pesos de complexidade do seu portfólio de processos. Confira a soma antes de seguir: a planilha não verifica esse campo e, se os três pesos não fecharem em 100%, todo o custo ponderado sai errado sem qualquer aviso na aba Resultado.
 
@@ -55,7 +55,7 @@ Os campos de jornada, dias úteis e fator de eficiência vêm preenchidos com os
 !!! note "Exemplo trabalhado · taxa patronal efetiva"
     O Instituto Alfa apurou na folha que recolheu R$ 38,5 milhões de contribuições patronais, somados RPPS e Funpresp, sobre R$ 200 milhões de remunerações no ano. A taxa efetiva é 38,5 ÷ 200 = 19,25%. É essa conta, com os números da sua folha, que deve entrar no campo 4. Não use um percentual genérico de livro. No levantamento federal, a taxa efetiva variou de 8,89% a 24,11% entre as unidades, conforme a composição de vínculos de cada uma.
 
-## <span style="display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-size: 15px; font-weight: bold; vertical-align: middle; margin-right: 6px;">2</span> Passo 2 · Aba Custos_Indiretos
+## <span class="guide-trail-heading-marker">2</span> Passo 2 · Aba Custos_Indiretos
 
 Peça ao setor de orçamento a execução liquidada do GND 3 do exercício e classifique apenas quatro grupos: custos prediais (energia, água, limpeza, vigilância, manutenção, locação de imóveis), tecnologia da informação e comunicação, apoio administrativo em sentido literal (recepção, protocolo, material de expediente, reprografia) e demais custos estruturais, incluindo capacitação.
 
@@ -71,7 +71,7 @@ Incluir os cedidos amplia o denominador, reduz o custo indireto por hora e é, p
 !!! note "Exemplo trabalhado · overhead"
     O Instituto Alfa classificou R$ 20 milhões de prediais, R$ 8 milhões de TIC, R$ 10 milhões de apoio administrativo e R$ 4 milhões de demais custos, totalizando R$ 42 milhões elegíveis. Com 1.500 servidores, a capacidade total é 1.500 × 87.696 = 131.544.000 minutos. O overhead é 42.000.000 ÷ 131.544.000 = R$ 0,3193 por minuto, ou R$ 19,16 por hora. Esse valor entra igual no custo-hora de todos os perfis.
 
-## <span style="display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-size: 15px; font-weight: bold; vertical-align: middle; margin-right: 6px;">3</span> Passo 3 · Aba Pools_Perfis
+## <span class="guide-trail-heading-marker">3</span> Passo 3 · Aba Pools_Perfis
 
 Aqui você traduz os nove perfis do processo para a sua estrutura real. Para cada perfil, identifique o setor correspondente, que é o pool (conjunto de servidores que executa as atividades daquele perfil e serve de base ao respectivo custo-hora), registre a justificativa, informe quantos servidores ele tem e calcule na folha duas medianas: a remuneração anual bruta de todos os servidores do pool e o benefício anual apenas de quem recebe benefício.
 
@@ -90,7 +90,7 @@ As três linhas de subperfil da Equipe de Planejamento servem para que a unidade
 !!! warning "Atenção · erro mais comum neste passo"
     Não use a remuneração do contracheque de um mês multiplicada por 12. Um servidor com contracheque de R$ 12.000 custa R$ 144.000 nessa conta errada, mas o acumulado anual real, com gratificação natalina, adicional de férias e demais parcelas, pode passar de R$ 160.000. Use o acumulado anual bruto da folha, que já captura tudo.
 
-## <span style="display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-size: 15px; font-weight: bold; vertical-align: middle; margin-right: 6px;">4</span> Passo 4 · Aba CCR_Perfis
+## <span class="guide-trail-heading-marker">4</span> Passo 4 · Aba CCR_Perfis
 
 Nada a preencher. A aba busca as medianas do Passo 3, aplica os encargos, soma os benefícios, divide pela capacidade prática e incorpora o overhead, entregando o custo por minuto e por hora de cada perfil. Confira três coisas. A coluna final, em reais por hora, tem valores plausíveis para a sua realidade salarial?
 
@@ -99,7 +99,7 @@ A linha da Assessoria Jurídica está usando a taxa patronal do campo 5, e não 
 !!! note "Exemplo trabalhado · conferência do CCR"
     Área Requisitante do Instituto Alfa: remuneração mediana de R$ 180.000, encargos de 19,25% equivalentes a R$ 34.650 e benefícios de R$ 14.000 somam R$ 228.650 por ano. Dividindo pela capacidade de 87.696 minutos, chega-se a R$ 2,6073 por minuto. Somando o overhead de R$ 0,3193, o CCR é de R$ 2,9266 por minuto, ou R$ 175,60 por hora. Confira na célula J6 da aba.
 
-## <span style="display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-size: 15px; font-weight: bold; vertical-align: middle; margin-right: 6px;">5</span> Passo 5 · Aplicar o questionário de tempos
+## <span class="guide-trail-heading-marker">5</span> Passo 5 · Aplicar o questionário de tempos
 
 O questionário completo da CGU é o Anexo IV deste guia, com as 22 atividades, o quadro que indica quais questões cabem a cada perfil, os campos de resposta para os três cenários, a fundamentação legal e o espaço de justificativa. Você pode imprimi-lo, distribuí-lo como arquivo ou transpor as questões para um formulário eletrônico. O importante é usar as questões como estão, para garantir comparabilidade.
 
@@ -118,7 +118,7 @@ Exija a justificativa de cada estimativa. Ela é o principal antídoto contra o 
 
 O tempo da análise jurídica no pregão pode ser tomado do levantamento federal, feito junto à própria AGU. Na administração direta, 10 horas na baixa, 11 na média e 13 na alta complexidade. Nas autarquias e fundações, 6, 11 e 19 horas, respectivamente. A diferença entre os dois regimes é estrutural, de fluxo, e foi confirmada pela AGU. Registre o uso na justificativa da etapa.
 
-## <span style="display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-size: 15px; font-weight: bold; vertical-align: middle; margin-right: 6px;">6</span> Passo 6 · Limpar as respostas antes de usar, em papel de trabalho
+## <span class="guide-trail-heading-marker">6</span> Passo 6 · Limpar as respostas antes de usar, em papel de trabalho
 
 Respostas de questionário vêm com ruído, e usar tudo sem crítica contamina o resultado. Antes de qualquer regra, uma convenção: o valor zero é tratado como dado ausente, e não como tempo nulo. Em formulário eletrônico o campo costuma iniciar em zero, e quem não participa da etapa tende a não alterá-lo, de modo que incluir os zeros rebaixaria artificialmente a mediana.
 
@@ -137,13 +137,13 @@ Aplique então, nesta ordem, cinco regras que, somadas à convenção do zero j�
 !!! warning "Atenção · células com poucas observações"
     Com menos de três observações não há teste de atipicidade possível. Nesses casos, marque a célula e leve-a à conferência da área, sem excluir nada por conta própria. Com duas observações, sinalize manualmente quando a razão entre o maior e o menor valor exceder dez vezes. Registre todas as sinalizações, inclusive as mantidas, em papel de trabalho próprio, com etapa, cenário, perfil, valor, mediana, número de observações e decisão. Toda exclusão deve ser reversível mediante evidência.
 
-## <span style="display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-size: 15px; font-weight: bold; vertical-align: middle; margin-right: 6px;">7</span> Passo 7 · Apurar as medianas em papel de trabalho
+## <span class="guide-trail-heading-marker">7</span> Passo 7 · Apurar as medianas em papel de trabalho
 
 Depois da limpeza, organize as respostas válidas no seu papel de trabalho, uma linha por etapa, perfil e cenário, uma coluna por respondente, e calcule a mediana de cada linha. Registre ao lado duas coisas que viajam com a mediana até o fim do trabalho: o número de respondentes que a sustentam e o intervalo de ordem estatística do item 7.1.
 
 Lembre a regra do item 3.7: mediana dentro do perfil e soma entre perfis, ambas executadas aqui, no seu papel de trabalho. O kit recebe o tempo já consolidado da etapa. Etapas com menos de três respostas valem, mas devem ser tratadas como de baixa robustez, sem conclusões fortes, e o papel de trabalho deve consignar isso. O papel de trabalho é a peça que sustenta o número diante de questionamento futuro: guarde-o com a mesma disciplina de qualquer evidência de auditoria.
 
-## <span style="display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-size: 15px; font-weight: bold; vertical-align: middle; margin-right: 6px;">8</span> Passo 8 · Aba Tempos_Etapas
+## <span class="guide-trail-heading-marker">8</span> Passo 8 · Aba Tempos_Etapas
 
 Esta é a aba onde você digita. Há uma linha por etapa, com uma célula amarela para cada cenário: lance nelas o tempo consolidado da etapa, já somado entre perfis no seu papel de trabalho.
 
@@ -160,7 +160,7 @@ Cada etapa traz o fundamento legal correspondente, útil para responder a questi
 !!! note "Exemplo trabalhado · da mediana ao custo"
     Com as medianas lançadas, a aba Custo_Pregão calcula cada custo sem nenhuma intervenção. O documento de formalização da demanda do Instituto Alfa, com 6 horas medianas na complexidade média e perfil da Área Requisitante a R$ 175,60 por hora, custa R$ 1.053,57 no cenário médio. A mesma lógica se repete nas 22 etapas e nos três cenários.
 
-## <span style="display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-size: 15px; font-weight: bold; vertical-align: middle; margin-right: 6px;">9</span> Passo 9 · Ler a aba Resultado
+## <span class="guide-trail-heading-marker">9</span> Passo 9 · Ler a aba Resultado
 
 A aba final mostra tudo em uma tela. A manchete, destacada em verde, é o custo recorrente do pregão. Abaixo dela vêm os adicionais de registro de preços e de contencioso, custos cheios para somar apenas quando o processo os utiliza, o esforço por processo em horas, o custo recorrente em cada cenário de complexidade e a ancoragem histórica no estudo FIA/USP.
 
