@@ -44,6 +44,7 @@ extra_css:
   - css/toolbar.css
   - css/components.css
   - css/accessibility.css
+  - css/home.css
 
 extra_javascript:
   - js/custom.js
